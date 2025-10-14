@@ -1,9 +1,10 @@
 Welcome to Starcatcher's wiki!
 
-**This wiki is very low on priority for the mod's development, if you wish to add compatibility ASAP I encourage you to contact me through discord!**
-
-https://discord.gg/tCs89QTuzn
-
+> [!WARNING] 
+> 🏗️ _This wiki is very low on priority for the mod's development!_
+> if you wish to add compatibility ASAP I encourage you to contact me through discord! 
+>
+> ➡️**Join the [Discord](https://discord.com/invite/WsuFsGSegD)**
 
 
 Here is an example json with all the fields you can change as of version v0.4
