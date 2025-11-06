@@ -180,8 +180,80 @@ Specifically, thin sweet-spots will increase their hitbox by 4 degrees, and larg
 
 ### Impatient Bobber
 Whilst equipped, fish will bite quicker. 
-Specifically, the change will go from 1/100 every tick (with a min of 100 ticks, and a max of 300 ticks),
+Specifically, from 1/100 every tick (with a min of 100 ticks, and a max of 300 ticks), to 1/20 every tick (with a min of 80 ticks).
 
 <img width="965" height="251" alt="image" src="https://github.com/user-attachments/assets/3cbb64ef-73c1-4b97-b341-303a7a763702" />
 
+### Frog Bobber
+It doesn't do anything. For now. 
+
+<img width="727" height="245" alt="image" src="https://github.com/user-attachments/assets/6ea1e147-8ffe-4440-8a37-7b2107cde90e" />
+
+# Baits
+You may use baits to help track down specific fish. Bait does not make fish bite faster, it simply makes it more likely for fish attracted to that bait to bite instead of others. 
+
+> [!NOTE] 
+> Baits are completely data-driven and as such can be any item and affect any fish the modpack developer desires.
+> This wiki only covers the default behaviours.
+
+### Obtaining baits
+
+Baits can be crafted, each with their unique recipe. There is currently no built-in other way of obtaining baits, modpack developrs of course can modify this with a custom recipe or custom loot.
+
+### Cherry Bait
+Attracts Blossomfish, Petaldrift Carp, Pink Koi, Morganite, Rose Siamese Fish, and blossom Bass (if the Tide mod is installed).
+
+<img width="659" height="217" alt="image" src="https://github.com/user-attachments/assets/acdca3fd-a0fb-4227-9b5a-47382fd2bf10" />
+<img width="389" height="194" alt="image" src="https://github.com/user-attachments/assets/26e9b681-1f20-4202-8b97-70cbffb4d573" />
+
+### Lush bait 
+Attracts Vivid Moss, Fluttergill (if Tide is installed) and Wildsplash (if Fish of Thieves is installed).
+
+<img width="780" height="214" alt="image" src="https://github.com/user-attachments/assets/94da998c-ba5f-4be8-ac41-00f972986e33" />
+<img width="388" height="579" alt="image" src="https://github.com/user-attachments/assets/7ce5ee1d-c735-465d-86dd-aaf3f92c1634" />
+
+### Dripstone Bait
+Attracts Fossilized Angelfish, Dripfin, Yellowstone Fish and Dripstone Darter (if Tide is installed).
+
+<img width="771" height="213" alt="image" src="https://github.com/user-attachments/assets/20447562-b260-4324-bc52-fc769e778f47" />
+<img width="388" height="385" alt="image" src="https://github.com/user-attachments/assets/084ee63d-6622-4eae-aeac-dc3b64b3e265" />
+
+### Murkwater Bait
+Attracts Sludge Catfish, Lily Snapper, Sage Catfish, Mossy Boot (trash), Slimefin Snapper (if Tide is installed), Leech (if Aquaculture is installed) and Box Turtle (if Aquaculture is installed).
+
+<img width="679" height="177" alt="image" src="https://github.com/user-attachments/assets/3ddc8bfe-b2ec-4357-813f-4975a350ca44" />
+<img width="386" height="384" alt="image" src="https://github.com/user-attachments/assets/c5b506b2-663a-48f8-9a91-46fc45015db9" />
+
+
+### Sculk Bait
+Attracts Sculkfish, Glowing Dark and Echofun Snapper (if Tide is installed).
+
+<img width="693" height="240" alt="image" src="https://github.com/user-attachments/assets/3e63195d-f739-4954-99ae-bd2d117607f6" />
+<img width="386" height="194" alt="image" src="https://github.com/user-attachments/assets/bfba2382-12fa-4164-b081-0251f90b4300" />
+
+### Legendary Bait
+Attracts Aurora, Boreal, Azure Crystalback Minnow, Joel, Shroomfish, Lush Pike, Ward, Obsidian Eel, Midas Fish (if Tide is installed), Voidseeker (if Tide is installed), Shooting Starfish (if Tide is installed) and Piranha (if Aquaculture is installed).
+
+<img width="655" height="221" alt="image" src="https://github.com/user-attachments/assets/64e34a10-0262-44c5-9e01-4005a1080441" />
+<img width="384" height="382" alt="image" src="https://github.com/user-attachments/assets/f2a6e5ca-029a-401c-8c91-aab4e8231a34" />
+
+### Meteorological Bait
+Whilst using this bait, fish ignore their weather conditions, allowing them to be fished in any weather conditions.
+
+<img width="711" height="243" alt="image" src="https://github.com/user-attachments/assets/976aa3d8-47ca-46ab-9272-1730e14486b1" />
+<img width="384" height="192" alt="image" src="https://github.com/user-attachments/assets/7661d13e-19a8-48ea-bcfe-33b3a347bdd9" />
+
+# Gadgets
+
+Gadgets are still a WIP feature and are likely to change in the upcoming versions.
+
+Gadgets are obtained through treasures much like Hooks and Bobbers.
+
+Some Gadgets may also be crafted.
+
+### Fish Spotter
+This gadget will show you a quick preview of the fishes available around you while it's being held.
+
+<img width="389" height="197" alt="image" src="https://github.com/user-attachments/assets/d7124a29-5c4c-4d6d-a6b1-99a11d4d0d33" />
+<img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/6e95565a-55cc-4582-9ef4-4b6b8bba66a5" />
 
