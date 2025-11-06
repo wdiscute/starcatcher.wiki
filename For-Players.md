@@ -272,3 +272,49 @@ This gadget will show you a quick preview of the fishes available around you whi
 <img width="389" height="197" alt="image" src="https://github.com/user-attachments/assets/d7124a29-5c4c-4d6d-a6b1-99a11d4d0d33" />
 <img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/6e95565a-55cc-4582-9ef4-4b6b8bba66a5" />
 
+# Trophies (One-time catches)
+
+## Trophies
+
+> [!NOTE] 
+> Trophies are completely data-driven and as such can be any item and have any restriction the modpack developer desires.
+> This wiki only covers the default trophies.
+
+Trophies are items that are awarded when fishing and a certain number of restrictions have been met. They server no purpose other than to flex on your friends.
+
+Every trophy you collect will be saved on your Starcatcher's Guide, as proof you've caught it! Trophies can only be caught once.
+
+<img width="325" height="390" alt="image" src="https://github.com/user-attachments/assets/a5381429-d951-4301-99fc-93db72671aa8" />
+
+You may hover the trophy to see it's requirements.
+
+<img width="596" height="385" alt="image" src="https://github.com/user-attachments/assets/8e58aacc-c098-4184-8b8f-09f601266e5d" />
+
+[All Trophies can be found here!](https://github.com/wdiscute/starcatcher/tree/main/src/generated/resources/data/starcatcher/starcatcher/trophy)
+
+## Secrets
+
+> [!NOTE] 
+> Secrets are completely data-driven and as such can be any item and have any restriction the modpack developer desires.
+> This wiki only covers the default behaviours.
+
+Much like Trophies, Secrets are awarded when fishing and the requirements have been met. Unlike Trophies, Secrets are not shown until caught. As such the requirements are also not shown.
+
+> [!WARNING] 
+> THIS NEXT SECTION IS SPOILERS!! It is recommended you play the mod without knowing about how to get each Secret!
+
+[All Secrets can be found here!](https://github.com/wdiscute/starcatcher/tree/main/src/generated/resources/data/starcatcher/starcatcher/trophy)
+
+
+## Extras
+
+> [!NOTE] 
+> Extras are completely data-driven and as such can be any item and have any restriction the modpack developer desires.
+> This wiki only covers the default behaviours.
+
+Much like Trophies and Secrets, Extras are awarded when fishing and the requirements have been met. Unlike Trophies and Secrets, Extras are not shown or saved anywhere in the guide. They server as one-time rewards that can be fished based on different hidden requirements.
+
+> [!WARNING] 
+> THIS NEXT SECTION IS SPOILERS!! It is recommended you play the mod without knowing about how to get each Extra!
+
+[All Extras can be found here!](https://github.com/wdiscute/starcatcher/tree/main/src/generated/resources/data/starcatcher/starcatcher/trophy)
