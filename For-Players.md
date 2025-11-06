@@ -17,11 +17,11 @@ The guide book can be crafted by combining a book with your Starcatcher's Rod. I
 
 <img width="387" height="193" alt="image" src="https://github.com/user-attachments/assets/f23bbc44-f384-459f-a230-ec0ecac82ce4" />
 
-<img width="1238" height="775" alt="image" src="https://github.com/user-attachments/assets/32546576-51bd-4d6c-81aa-5bea273e9023" />
+<img width="619" height="387" alt="image" src="https://github.com/user-attachments/assets/32546576-51bd-4d6c-81aa-5bea273e9023" />
 
 This wiki will not cover all the inner works of the guide. Make sure to check it in-game!
 
-<img width="1261" height="781" alt="image" src="https://github.com/user-attachments/assets/e8b905d5-779c-4551-941a-9b37569bca07" />
+<img width="619" height="387" alt="image" src="https://github.com/user-attachments/assets/e8b905d5-779c-4551-941a-9b37569bca07" />
 
 
 ## Starcatcher's Rod
