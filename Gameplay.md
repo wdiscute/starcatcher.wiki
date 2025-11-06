@@ -73,6 +73,8 @@ Treasures will often award you with new hooks and bobbers to use!
 
 # Hooks
 
+Every hook is displayed in the in-game Starcatcher's Guide with a basic description. This wiki purposely provides slightly more information about them than the guide.
+
 ### Obtaining hooks
 
 Hooks are mostly obtained through treasures, however some of them might have other requirements or an extra way to get them. Head over to the Secrets area to learn more.
@@ -84,6 +86,8 @@ Hooks need to be equipped in your Starcatcher rod's menu to have an effect.
 ### Iron Hook
 This is the hook your rod comes with and provides no special effects.
 
+<img width="705" height="210" alt="image" src="https://github.com/user-attachments/assets/796bf7e0-2d7f-4c2f-a35b-e22a9b9dd53f" />
+
 ### Gold Hook
 Whilst the Gold Hook is equipped the amount of exp you get will be increased based on the maximum consecutive green sweet-spots hit during the minigame.
 
@@ -91,8 +95,93 @@ The formula is: `base_exp * (consecutive_hits / 3) + 1`
 
 This means that if you hit 8 sweet-spots in a row, miss one, and then hit 3 after, your `consecutive_hits` score will be 8.
 
-### Shiny Hook
-Whilst the Shiny Hook is equipped, hitting 3 green sweet-spots in a row will force a treasure to appear!
+<img width="738" height="268" alt="image" src="https://github.com/user-attachments/assets/f0286fbc-13b3-442f-8415-84b13b841007" />
 
-### Crystal hook
+### Shiny Hook
+Whilst the Shiny Hook is equipped, hitting 3 green sweet-spots in a row will force a treasure to appear! Simple as that.
+
+<img width="751" height="274" alt="image" src="https://github.com/user-attachments/assets/c02bcff2-ab74-405e-b64a-db1a1b3d9e35" />
+
+### Crystal Hook
+The Crystal Hook is (currently) the only way to allow for lava-fishing. Behind the scenes it simply prevents the hook from being killed by lava.
+
+<img width="912" height="250" alt="image" src="https://github.com/user-attachments/assets/fc84327e-7638-4daa-a94b-8d93c2ca705b" />
+
+### Mossy Hook
+
+The Mossy Hook increases the difficulty of fishes, but completing a **Perfect Catch** will award you with a treasure!
+
+Specifically, if the fish is `common`, `uncommon` or `rare` the difficulty will be increased to the following, otherwise it will keep it's original difficulty, and still award the treasure.
+
+<img width="602" height="386" alt="image" src="https://github.com/user-attachments/assets/8e4a7367-17c4-4f7e-910a-4d3e199fd5ea" />
+
+<img width="814" height="273" alt="image" src="https://github.com/user-attachments/assets/4b37e27d-ea31-47c1-befd-174799ed1f41" />
+
+### Split Hook
+Whilst equipped, completing a **Perfect Catch** will award you two fishes instead of just one. Specifically, it sets the itemstack count to 2, so an item which can only be single stacked, like an enchanted book, is not affected by this hook.
+
+<img width="815" height="247" alt="image" src="https://github.com/user-attachments/assets/461e27b4-40f2-4d7b-9610-790894a9acf9" />
+
+### Stone Hook
+Whilst equiped, hitting a sweet-spot will stop the fish from naturally decaying. Missing a sweet-spot will apply a penalty as usual.
+
+The amount of time the fish is held is based on the rarity, specifically:
+
+40 ticks for common fish (2 seconds)
+20 ticks for common fish (1 second)
+15 ticks for common fish (0.75 seconds)
+10 ticks for common fish (0.5 seconds)
+5 ticks for common fish (0.25 seconds)
+
+<img width="842" height="257" alt="image" src="https://github.com/user-attachments/assets/8a24b080-bdc0-4870-92fc-ae2878b71876" />
+
+# Bobbers
+Bobbers mostly provide some fun and goofy visual changes. Similar to Hooks, Bobbers are displayed in the in-game Starcatcher's Guide. This wiki purposely provides slightly more information about them than the guide.
+
+The only bobber that affects the minigame is the Steady Bobbers, this is done on purpose to allow for it to pair with Hooks such as the Stone Hook or Crystal Hook to aid players who might struggle with the minigame for harder difficulty fishes.
+
+### Obtaining Bobbers
+
+Bobbers are only obtained through treasures.
+
+<img width="478" height="186" alt="image" src="https://github.com/user-attachments/assets/a0c6e9d3-8225-4aa4-9cb1-f668d8a7c8b9" />
+
+### Creeper Bobber
+Whilst equipped, there is a 20% chance fishing will instead reel in a creeper.
+
+<img width="766" height="246" alt="image" src="https://github.com/user-attachments/assets/f7fdf37a-2ec3-4133-ae66-8c1738a9b8e7" />
+
+### Glitter Bobber
+Whilst equipped, the particles for hitting sweet-spots will be sparkly and glittery. That's all.
+
+<img width="494" height="216" alt="image" src="https://github.com/user-attachments/assets/eae9c58b-bb70-4fc2-9a7f-a8fef6c963e7" />
+
+### Colorful Bobber
+Whilst equipped, the color of the bobber, fishing line, and sweet-spot particles will be be of whatever color the Colorful Bobber is currently holding.
+
+You may change the color being held by right clicking with the bobber in your hand. A message in the action bar will show containing the new color.
+
+<img width="583" height="215" alt="image" src="https://github.com/user-attachments/assets/35c821a1-97bd-4c82-992f-695a03793c06" />
+
+### Frugal Bobber
+Whilst equipped, bait will only be consumed 20% of the time.
+
+<img width="857" height="249" alt="image" src="https://github.com/user-attachments/assets/41a5da64-2f69-4d4c-be2b-4e1e46a451e5" />
+
+### Steady Bobber
+Whilst equipped, the size of green sweet-spots will be increased, making them easier to hit.
+
+<img width="259" height="351" alt="image" src="https://github.com/user-attachments/assets/aee89afb-d9e8-4fc3-97b6-67b035a0adac" />
+<img width="271" height="345" alt="image" src="https://github.com/user-attachments/assets/6fd17dda-703d-46e4-a424-0bc9b816d34f" />
+
+Specifically, thin sweet-spots will increase their hitbox by 4 degrees, and large sweet-spots will increase their hitbox by 10 degrees.
+
+<img width="757" height="249" alt="image" src="https://github.com/user-attachments/assets/da72a41f-d44b-4459-a928-8e9ba8fe0636" />
+
+### Impatient Bobber
+Whilst equipped, fish will bite quicker. 
+Specifically, the change will go from 1/100 every tick (with a min of 100 ticks, and a max of 300 ticks),
+
+<img width="965" height="251" alt="image" src="https://github.com/user-attachments/assets/3cbb64ef-73c1-4b97-b341-303a7a763702" />
+
 
