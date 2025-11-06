@@ -9,6 +9,21 @@ This wiki will try it's best to go through all the systems and provide a more in
 
 # Getting started
 
+## Starcatcher's Guide
+
+Starcatcher features a very dinamic in-game guide, which will display a lot of info related to everything the mod has, and information specific to your player, such as which fishes you've caught, your trophies, secrets found and more!
+
+The guide book can be crafted by combining a book with your Starcatcher's Rod. It will not consume the rod.
+
+<img width="387" height="193" alt="image" src="https://github.com/user-attachments/assets/f23bbc44-f384-459f-a230-ec0ecac82ce4" />
+
+<img width="1238" height="775" alt="image" src="https://github.com/user-attachments/assets/32546576-51bd-4d6c-81aa-5bea273e9023" />
+
+This wiki will not cover all the inner works of the guide. Make sure to check it in-game!
+
+<img width="1261" height="781" alt="image" src="https://github.com/user-attachments/assets/e8b905d5-779c-4551-941a-9b37569bca07" />
+
+
 ## Starcatcher's Rod
 Starcatcher does not modify the vanilla fishing rod behaviour, as such if you wish to interact with the mod you'll first need a Starcatcher's rod!
 
