@@ -75,7 +75,7 @@ Treasures will often award you with new hooks and bobbers to use!
 
 Every hook is displayed in the in-game Starcatcher's Guide with a basic description. This wiki purposely provides slightly more information about them than the guide.
 
-### Obtaining hooks
+## Obtaining hooks
 
 Hooks are mostly obtained through treasures, however some of them might have other requirements or an extra way to get them. Head over to the Secrets area to learn more.
 
@@ -140,7 +140,7 @@ Bobbers mostly provide some fun and goofy visual changes. Similar to Hooks, Bobb
 
 The only bobber that affects the minigame is the Steady Bobbers, this is done on purpose to allow for it to pair with Hooks such as the Stone Hook or Crystal Hook to aid players who might struggle with the minigame for harder difficulty fishes.
 
-### Obtaining Bobbers
+## Obtaining Bobbers
 
 Bobbers are only obtained through treasures.
 
@@ -196,7 +196,7 @@ You may use baits to help track down specific fish. Bait does not make fish bite
 > Baits are completely data-driven and as such can be any item and affect any fish the modpack developer desires.
 > This wiki only covers the default behaviours.
 
-### Obtaining baits
+## Obtaining baits
 
 Baits can be crafted, each with their unique recipe. There is currently no built-in other way of obtaining baits, modpack developrs of course can modify this with a custom recipe or custom loot.
 
