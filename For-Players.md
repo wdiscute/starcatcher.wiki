@@ -1,6 +1,4 @@
-Starcatcher is a fishing mod, adding a new fishing minigame, 90+ fishes, different hooks and bobbers, secrets, trophies and more!
-
-This wiki will try it's best to go through all the systems and provide a more in-depth explaination than the in-game guide which purposely hides some of the system's underlying behaviours.
+Starcatcher is a fishing mod, adding a new fishing minigame, 90+ fishes, cosmetics, fishing tournaments, and more!
 
 > [!WARNING] 
 > 🛑 Everything in Starcatcher is Data-Driven! If you're Starcatcher as part of a modpack there is a high chance
@@ -11,35 +9,33 @@ This wiki will try it's best to go through all the systems and provide a more in
 
 ## Starcatcher's Guide
 
-Starcatcher features a very dinamic in-game guide, which will display a lot of info related to everything the mod has, and information specific to your player, such as which fishes you've caught, your trophies, secrets found and more!
+Starcatcher features a dynamic in-game guide which will acompany you throughout your fishing journey. It records every fish you've caught, where to catch each fish, every Upgrade, cosmetic and more.
 
-The guide book can be crafted by combining a book with your Starcatcher's Rod. It will not consume the rod.
+This wiki will not go over the contents of the guide.
 
-<img width="387" height="193" alt="image" src="https://github.com/user-attachments/assets/f23bbc44-f384-459f-a230-ec0ecac82ce4" />
+The guide book can be crafted by combining a book with your Starcatcher's Rod. The recipe does not consume the rod.
 
-<img width="619" height="387" alt="image" src="https://github.com/user-attachments/assets/32546576-51bd-4d6c-81aa-5bea273e9023" />
-
-This wiki will not cover all the inner works of the guide. Make sure to check it in-game!
-
-<img width="619" height="387" alt="image" src="https://github.com/user-attachments/assets/e8b905d5-779c-4551-941a-9b37569bca07" />
-
+<img width="387" height="190" alt="image" src="https://github.com/user-attachments/assets/0d2d523d-72b5-4d05-b4c8-5058cb975bca" />
 
 ## Starcatcher's Rod
 Starcatcher does not modify the vanilla fishing rod behaviour, as such if you wish to interact with the mod you'll first need a Starcatcher's rod!
 
-To craft it you'll need some sticks, a Starcatcher's Twine, and an Iron Hook.
+To craft it you'll need some sticks (or a vanilla rod), a Starcatcher's Twine, an Iron Hook, and a Bobber.
 
-<img width="385" height="193" alt="image" src="https://github.com/user-attachments/assets/10f3394f-78fb-4821-bed7-68a721f5025c" />
+<img width="384" height="387" alt="image" src="https://github.com/user-attachments/assets/0a9ebbcd-c8fc-4720-8505-c461418528d6" />
 
-<img width="381" height="189" alt="image" src="https://github.com/user-attachments/assets/3bb922e2-6112-45a8-99a7-ad3a5e0369ab" />
+<img width="387" height="191" alt="image" src="https://github.com/user-attachments/assets/f6639eab-a842-44d6-88e2-4b5c46614bcf" />
 
-<img width="384" height="191" alt="image" src="https://github.com/user-attachments/assets/b38c36b8-84aa-4fc4-82d7-99a0d2779407" />
+<img width="382" height="189" alt="image" src="https://github.com/user-attachments/assets/32f6b11d-8836-47ae-b6a2-776e826325f4" />
 
-## Starcatcher's Menu
+<img width="384" height="191" alt="image" src="https://github.com/user-attachments/assets/2534ac7a-8d55-4119-9c33-de7e88c32d71" />
 
-By crouch + right clicking, you can open the rod's menu where you may add or replace your hook, bobber and baits. Each of these will modify fishing in some way. Check the corresponding section for more information on their effects.
 
-<img width="541" height="510" alt="image" src="https://github.com/user-attachments/assets/f9930ad7-a4b8-4501-bacb-269bfaeb571b" />
+## Added Bobber, Baits, & Hooks to your rod
+
+By crouching and right clicking, you can open the rod's menu where you may add or replace your hook, bobber and baits. Each of these will modify fishing in some way.
+
+<img width="531" height="504" alt="image" src="https://github.com/user-attachments/assets/a27b976f-26bb-4612-9ac5-0c159afc4fdb" />
 
 
 # Fishing
@@ -50,21 +46,21 @@ As with vanilla fishing, right clicking with the rod in your hand will cast your
 
 <img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/29a98c7f-8ac5-4d14-ba6b-56da8c50d43f" />
 
-Once a fish has bitten, an exclamation mark will show above the hook [likely to be reworked in the furure].
+Once a fish has bitten, a sound will play similar to vanilla and particles will come out of the water. Adittionally, a [!] particle can be enablerd in the config settings (disabled by default).
 
 <img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/b7e34d01-1859-4656-8df5-c24273ec2c93" />
 
-You must then right click with your rod. If you caught a fish, the fishing minigame will start. In the case of secrets, trophies, and trash the minigame will be skipped and you will get the item directly.
+You must then right click with your rod. Depending on the catch, you might get the item right away but most of the time a minigame will start.
 
 ## Fishing minigame
 
 ### Minigame
 
-During the fishing minigame your objective is to pull the fish out of the water by hitting the green sweet-spots which will boost your fish upwards. Missing a sweet-spot will push your fish down, eventually letting it escape. 
+During the fishing minigame your objective is to pull the fish out of the water by hitting the different sweet-spots which will pull your fish towards the surface. Missing a sweet-spot will allow your fish to swim away, eventually letting it escape. 
 
 <img width="739" height="572" alt="image" src="https://github.com/user-attachments/assets/e1113b92-f8d2-4d14-9b17-608be2e9df26" />
 
-Completing the minigame awards you with the fish, alongside experience based on the fishe's rarity.
+Completing the minigame awards you with the fish, experience based on the fishe's rarity, and whatever other items or treasures modifiers might have given you.
 
 **Common** fishes award **4** experience points.
 **Uncommon** fishes award **8** experience points.
@@ -78,199 +74,195 @@ Completing the minigame awards you with the fish, alongside experience based on 
 
 ### Treasure
 
-Every so often you might find a treasure! Treasure only show up when fishing higher difficulty fishes.
+Every so often you might find a treasure! Treasure might also be triggered by modifiers such as the one in a Shiny Hook
 
 <img width="752" height="546" alt="image" src="https://github.com/user-attachments/assets/d3f0c4de-9dbc-4345-be4c-c9107a5ea014" />
 
-To successfully grab the treasure you must hit the red sweet-spots until the bar on the left is completely full, and then finish the fishing minigame.
+To successfully grab the treasure you must hit the gold sweet-spots until the bar on the left is completely full, and then successfully finish the minigame.
 
-Treasures will often award you with new hooks and bobbers to use!
+Treasures will often award you with new cosmetics to use!
 
-# Hooks
+#Modifiers
 
-Every hook is displayed in the in-game Starcatcher's Guide with a basic description. This wiki purposely provides slightly more information about them than the guide.
+Modifiers modify (as the name suggest) the fishing experience in many different ways. Many items such as hooks, baits & bobbers might have a modifier. Modifiers can be applied to any item, so modpacks might add modifiers to items not listed here.
 
-## Obtaining hooks
+<img width="791" height="212" alt="image" src="https://github.com/user-attachments/assets/4b7e2849-3efd-415c-8832-13d8154d9d74" />
 
-Hooks are mostly obtained through treasures, however some of them might have other requirements or an extra way to get them. Head over to the Secrets area to learn more.
 
-Hooks need to be equipped in your Starcatcher rod's menu to have an effect.
+# Bobbers, Baits, & Hooks
 
-<img width="479" height="183" alt="image" src="https://github.com/user-attachments/assets/d64dea84-cc21-4587-a147-3d963d298625" />
+Every item with a modifier must be equipped to have activate the respective effect, either in your rod (in the case of hooks, baits, & bobbers) or equipped as armor (in the case of hats for example). The rod itself may also have modifiers.
 
-### Iron Hook
-This is the hook your rod comes with and provides no special effects.
+<img width="1284" height="786" alt="image" src="https://github.com/user-attachments/assets/2cee3a78-fe18-4642-baf8-53a7b87c8647" />
 
-<img width="705" height="210" alt="image" src="https://github.com/user-attachments/assets/796bf7e0-2d7f-4c2f-a35b-e22a9b9dd53f" />
+By default, every Bobber, bait, and hook may be crafted. Much like every other recipe, this may change based on the modpack you're playing!
 
-### Gold Hook
-Whilst the Gold Hook is equipped the amount of exp you get will be increased based on the maximum consecutive green sweet-spots hit during the minigame.
+Since modifiers are data-driven, modpacks may change what each hook does. The information bellow is only accurate for base Starcatcher modifiers.
 
-The formula is: `base_exp * (consecutive_hits / 3) + 1`
+## Bobbers
 
-This means that if you hit 8 sweet-spots in a row, miss one, and then hit 3 after, your `consecutive_hits` score will be 8.
+**Steady Bobber**
 
-<img width="738" height="268" alt="image" src="https://github.com/user-attachments/assets/f0286fbc-13b3-442f-8415-84b13b841007" />
+Makes green sweet-spots bigger and therefore easier to hit.
 
-### Shiny Hook
-Whilst the Shiny Hook is equipped, hitting 3 green sweet-spots in a row will force a treasure to appear! Simple as that.
+<img width="1048" height="210" alt="image" src="https://github.com/user-attachments/assets/a1100748-bd45-40bb-bf21-087e848dbd62" />
 
-<img width="751" height="274" alt="image" src="https://github.com/user-attachments/assets/c02bcff2-ab74-405e-b64a-db1a1b3d9e35" />
+**Clear Bobber**
 
-### Crystal Hook
-The Crystal Hook is (currently) the only way to allow for lava-fishing. Behind the scenes it simply prevents the hook from being killed by lava.
+Slows down the vanishing rate of vanishing sweet-spots
 
-<img width="912" height="250" alt="image" src="https://github.com/user-attachments/assets/fc84327e-7638-4daa-a94b-8d93c2ca705b" />
+<img width="1145" height="197" alt="image" src="https://github.com/user-attachments/assets/d22d8007-4871-4fa7-beb8-a6f6f71ad533" />
 
-### Mossy Hook
 
-The Mossy Hook increases the difficulty of fishes, but completing a **Perfect Catch** will award you with a treasure!
+**Aqua Bobber**
 
-Specifically, if the fish is `common`, `uncommon` or `rare` the difficulty will be increased to the following, otherwise it will keep it's original difficulty, and still award the treasure.
+Adds an extra Aqua sweet-spots to every minigame. Aqua sweet-spots disappear once they vanish so you must hit them before that, or miss on-purpose to refresh their vanishing timer.
 
-<img width="602" height="386" alt="image" src="https://github.com/user-attachments/assets/8e4a7367-17c4-4f7e-910a-4d3e199fd5ea" />
+<img width="992" height="204" alt="image" src="https://github.com/user-attachments/assets/94e754fc-6c72-4510-81cc-9d805ce74c1d" />
 
-<img width="814" height="273" alt="image" src="https://github.com/user-attachments/assets/4b37e27d-ea31-47c1-befd-174799ed1f41" />
 
-### Split Hook
-Whilst equipped, completing a **Perfect Catch** will award you two fishes instead of just one. Specifically, it sets the itemstack count to 2, so an item which can only be single stacked, like an enchanted book, is not affected by this hook.
+**Vanilla-flavoured Bobber**
 
-<img width="815" height="247" alt="image" src="https://github.com/user-attachments/assets/461e27b4-40f2-4d7b-9610-790894a9acf9" />
+"Restores" the vanilla loot-table, whilst still allowing for baits to reduce bait time. This does not mean every item fished will be from vanilla, as other mods might add loot to vanilla's loottable.
 
-### Stone Hook
-Whilst equiped, hitting a sweet-spot will stop the fish from naturally decaying. Missing a sweet-spot will apply a penalty as usual.
+<img width="1090" height="199" alt="image" src="https://github.com/user-attachments/assets/8e9298ce-74f3-4343-bd23-d893289bf838" />
 
-The amount of time the fish is held is based on the rarity, specifically:
 
-40 ticks for common fish (2 seconds)
-20 ticks for common fish (1 second)
-15 ticks for common fish (0.75 seconds)
-10 ticks for common fish (0.5 seconds)
-5 ticks for common fish (0.25 seconds)
+## Hooks
 
-<img width="842" height="257" alt="image" src="https://github.com/user-attachments/assets/8a24b080-bdc0-4870-92fc-ae2878b71876" />
+**Iron Hook**
 
-# Bobbers
-Bobbers mostly provide some fun and goofy visual changes. Similar to Hooks, Bobbers are displayed in the in-game Starcatcher's Guide. This wiki purposely provides slightly more information about them than the guide.
+Does not provide any modifiers by default.
 
-The only bobber that affects the minigame is the Steady Bobbers, this is done on purpose to allow for it to pair with Hooks such as the Stone Hook or Crystal Hook to aid players who might struggle with the minigame for harder difficulty fishes.
+<img width="389" height="192" alt="image" src="https://github.com/user-attachments/assets/64bc8ec2-2d52-4283-b117-ba1d607fe18f" />
 
-## Obtaining Bobbers
+**Shiny Hook**
 
-Bobbers are only obtained through treasures.
+Successfully hitting 3 sweet-spots in a row will summon a treasure chest. Sweet-spots such as the frozen sweet-spot will still count
 
-<img width="478" height="186" alt="image" src="https://github.com/user-attachments/assets/a0c6e9d3-8225-4aa4-9cb1-f668d8a7c8b9" />
+**Gold Hook**
 
-### Creeper Bobber
-Whilst equipped, there is a 20% chance fishing will instead reel in a creeper.
+Adds an exp multiplier based on your maximum amount of sweet-spots hit in a row
 
-<img width="766" height="246" alt="image" src="https://github.com/user-attachments/assets/f7fdf37a-2ec3-4133-ae66-8c1738a9b8e7" />
+<img width="1150" height="196" alt="image" src="https://github.com/user-attachments/assets/a50f1833-8af3-454d-8f65-d7084ef2b046" />
 
-### Glitter Bobber
-Whilst equipped, the particles for hitting sweet-spots will be sparkly and glittery. That's all.
+**Mossy Hook**
 
-<img width="494" height="216" alt="image" src="https://github.com/user-attachments/assets/eae9c58b-bb70-4fc2-9a7f-a8fef6c963e7" />
+A perfect catch means completing the minigame without missing a single time
 
-### Colorful Bobber
-Whilst equipped, the color of the bobber, fishing line, and sweet-spot particles will be be of whatever color the Colorful Bobber is currently holding.
+<img width="1014" height="225" alt="image" src="https://github.com/user-attachments/assets/8afd100c-a102-40ee-8547-bbfdf88b5bae" />
 
-You may change the color being held by right clicking with the bobber in your hand. A message in the action bar will show containing the new color.
+**Stone Hook**
 
-<img width="583" height="215" alt="image" src="https://github.com/user-attachments/assets/35c821a1-97bd-4c82-992f-695a03793c06" />
+Hitting a sweet-spot will stop the fish from naturally decaying (swimming down) for a brief moment based on the fishe's rarity.
 
-### Frugal Bobber
-Whilst equipped, bait will only be consumed 20% of the time.
+Common: 2 seconds
+Uncommon: 2 seconds
+Rare: 1.5 seconds
+Epic: 0.5 seconds
+Legendary: 0.5 seconds
 
-<img width="857" height="249" alt="image" src="https://github.com/user-attachments/assets/41a5da64-2f69-4d4c-be2b-4e1e46a451e5" />
+<img width="1097" height="227" alt="image" src="https://github.com/user-attachments/assets/c44decaf-4ed1-4ec7-9d5c-d7a9f0c68849" />
 
-### Steady Bobber
-Whilst equipped, the size of green sweet-spots will be increased, making them easier to hit.
+**Split Hook**
 
-<img width="259" height="351" alt="image" src="https://github.com/user-attachments/assets/aee89afb-d9e8-4fc3-97b6-67b035a0adac" />
-<img width="271" height="345" alt="image" src="https://github.com/user-attachments/assets/6fd17dda-703d-46e4-a424-0bc9b816d34f" />
+If the item allows for it, the count will be set to 2 instead of 1, awarding an extra identical fish.
 
-Specifically, thin sweet-spots will increase their hitbox by 4 degrees, and large sweet-spots will increase their hitbox by 10 degrees.
+<img width="1104" height="195" alt="image" src="https://github.com/user-attachments/assets/4afab482-ee4d-4565-99bb-0a5cc560b605" />
 
-<img width="757" height="249" alt="image" src="https://github.com/user-attachments/assets/da72a41f-d44b-4459-a928-8e9ba8fe0636" />
+**Heavy Hook**
 
-### Impatient Bobber
-Whilst equipped, fish will bite quicker. 
-Specifically, from 1/100 every tick (with a min of 100 ticks, and a max of 300 ticks), to 1/20 every tick (with a min of 80 ticks).
+The moving rate of moving sweet-spots will be cut in half.
 
-<img width="965" height="251" alt="image" src="https://github.com/user-attachments/assets/3cbb64ef-73c1-4b97-b341-303a7a763702" />
+<img width="918" height="200" alt="image" src="https://github.com/user-attachments/assets/77e857bc-40d0-4e4c-9d16-68fe88f8474b" />
 
-### Frog Bobber
-It doesn't do anything. For now. 
+## Baits
 
-<img width="727" height="245" alt="image" src="https://github.com/user-attachments/assets/6ea1e147-8ffe-4440-8a37-7b2107cde90e" />
-
-# Baits
-You may use baits to help track down specific fish. Bait does not make fish bite faster, it simply makes it more likely for fish attracted to that bait to bite instead of others. 
+Baits can both have a modifier, and also sway the chances of catching a specific type of fish.
 
 > [!NOTE] 
 > Baits are completely data-driven and as such can be any item and affect any fish the modpack developer desires.
 > This wiki only covers the default behaviours.
 
-## Obtaining baits
+### Worms
 
-Baits can be crafted, each with their unique recipe. There is currently no built-in other way of obtaining baits, modpack developrs of course can modify this with a custom recipe or custom loot.
+Worms are obtained by bone mealing the farmland block. Every worm (and most baits) decrease the lure time.
 
-### Cherry Bait
-Attracts Blossomfish, Petaldrift Carp, Pink Koi, Morganite, Rose Siamese Fish, and blossom Bass (if the Tide mod is installed).
+**Worm**
 
-<img width="659" height="217" alt="image" src="https://github.com/user-attachments/assets/acdca3fd-a0fb-4227-9b5a-47382fd2bf10" />
-<img width="389" height="194" alt="image" src="https://github.com/user-attachments/assets/26e9b681-1f20-4202-8b97-70cbffb4d573" />
+<img width="432" height="187" alt="image" src="https://github.com/user-attachments/assets/01822dca-0d31-4fed-aa6f-0696c736c837" />
 
-### Lush bait 
-Attracts Vivid Moss, Fluttergill (if Tide is installed) and Wildsplash (if Fish of Thieves is installed).
+**Alighty Worm**
 
-<img width="780" height="214" alt="image" src="https://github.com/user-attachments/assets/94da998c-ba5f-4be8-ac41-00f972986e33" />
-<img width="388" height="579" alt="image" src="https://github.com/user-attachments/assets/7ce5ee1d-c735-465d-86dd-aaf3f92c1634" />
+If available, it will fish the entity version of the fish instead of the item.
 
-### Dripstone Bait
-Attracts Fossilized Angelfish, Dripfin, Yellowstone Fish and Dripstone Darter (if Tide is installed).
+<img width="755" height="205" alt="image" src="https://github.com/user-attachments/assets/669b991f-24ac-4e20-867c-325853919e6e" />
 
-<img width="771" height="213" alt="image" src="https://github.com/user-attachments/assets/20447562-b260-4324-bc52-fc769e778f47" />
-<img width="388" height="385" alt="image" src="https://github.com/user-attachments/assets/084ee63d-6622-4eae-aeac-dc3b64b3e265" />
+**Seeking Worm**
 
-### Murkwater Bait
-Attracts Sludge Catfish, Lily Snapper, Sage Catfish, Mossy Boot (trash), Slimefin Snapper (if Tide is installed), Leech (if Aquaculture is installed) and Box Turtle (if Aquaculture is installed).
+If there are any fishes in the available pool for the current restrictions which have not yet been caught, that fish will bite.
 
-<img width="679" height="177" alt="image" src="https://github.com/user-attachments/assets/3ddc8bfe-b2ec-4357-813f-4975a350ca44" />
-<img width="386" height="384" alt="image" src="https://github.com/user-attachments/assets/c5b506b2-663a-48f8-9a91-46fc45015db9" />
+### Fish-specific baits
 
+Most of the biome specific fishes have a prefered bait to make it less annoying to fish for them, as they are "competing" with unrestricted fishes for the chance.
 
-### Sculk Bait
-Attracts Sculkfish, Glowing Dark and Echofun Snapper (if Tide is installed).
+**Gunpowder Bait**
 
-<img width="693" height="240" alt="image" src="https://github.com/user-attachments/assets/3e63195d-f739-4954-99ae-bd2d117607f6" />
-<img width="386" height="194" alt="image" src="https://github.com/user-attachments/assets/bfba2382-12fa-4164-b081-0251f90b4300" />
+Needed to be able to fish up a creeper. Be careful!
 
-### Legendary Bait
-Attracts Aurora, Boreal, Azure Crystalback Minnow, Joel, Shroomfish, Lush Pike, Ward, Obsidian Eel, Midas Fish (if Tide is installed), Voidseeker (if Tide is installed), Shooting Starfish (if Tide is installed) and Piranha (if Aquaculture is installed).
+<img width="849" height="226" alt="image" src="https://github.com/user-attachments/assets/9fb334f5-91f2-4880-8125-dce2c24694fc" />
 
-<img width="655" height="221" alt="image" src="https://github.com/user-attachments/assets/64e34a10-0262-44c5-9e01-4005a1080441" />
-<img width="384" height="382" alt="image" src="https://github.com/user-attachments/assets/f2a6e5ca-029a-401c-8c91-aab4e8231a34" />
+**Cherry Bait**
 
-### Meteorological Bait
-Whilst using this bait, fish ignore their weather conditions, allowing them to be fished in any weather conditions.
+Cherry grove fishes are often attracted to this bait
 
-<img width="711" height="243" alt="image" src="https://github.com/user-attachments/assets/976aa3d8-47ca-46ab-9272-1730e14486b1" />
-<img width="384" height="192" alt="image" src="https://github.com/user-attachments/assets/7661d13e-19a8-48ea-bcfe-33b3a347bdd9" />
+<img width="832" height="198" alt="image" src="https://github.com/user-attachments/assets/19fa68fe-e2c5-4cae-813c-f7160894c210" />
+
+**Lush Bait**
+
+Lush caves fishes are often attracted to this bait
+
+<img width="384" height="574" alt="image" src="https://github.com/user-attachments/assets/60c4c0ae-8df9-4e38-a8fa-f6b662ebc565" />
+
+**Sculk Bait**
+
+Deep Dark fishes are often attracted to this bait
+
+<img width="387" height="189" alt="image" src="https://github.com/user-attachments/assets/80d151ab-9f7c-4947-9de7-5b6759cf712a" />
+
+**Dripstone Bait**
+
+Dripstone caves fishes are often attracted to this bait
+
+<img width="389" height="389" alt="image" src="https://github.com/user-attachments/assets/2557728b-8ec6-4684-937b-954a9fbc773a" />
+
+**Murkwater Bait**
+
+Swamp fishes are often attracted to this bait
+
+<img width="385" height="384" alt="image" src="https://github.com/user-attachments/assets/461712f7-84a1-4b6a-882a-fbba4ada5c29" />
+
+**Legendary Bait**
+
+Legendary fishes favour this bait greatly, making it much easier to target them.
+
+<img width="383" height="383" alt="image" src="https://github.com/user-attachments/assets/fcd113e4-9325-4063-893f-abc0e75a8fad" />
+
+**Meteorological Bait**
+
+Ignores Daytime & Weather restrictions when selecting the available fishes to catch. Restrictions such as Bait, fluid, biome, elevation etc still apply.
+
+<img width="1089" height="241" alt="image" src="https://github.com/user-attachments/assets/6121b801-d6d9-4f7c-ac3d-d83f4a2e7c60" />
+
 
 # Gadgets
 
-Gadgets are still a WIP feature and are likely to change in the upcoming versions.
+The only gadget currently available is the Fish Radar. It shows the fishes in the area, ignoring Daytime, Weather, & Fluid Restrictions, much like the "Fishes in Area" in the guide book.
 
-Gadgets are obtained through treasures much like Hooks and Bobbers.
+The Fish Radar may be found rarely inside treasures!
 
-Some Gadgets may also be crafted.
+<img width="297" height="312" alt="image" src="https://github.com/user-attachments/assets/ba6f2658-d1cf-47c9-ae30-3dd583cf0b94" />
 
-### Fish Spotter
-This gadget will show you a quick preview of the fishes available around you while it's being held.
-
-<img width="389" height="197" alt="image" src="https://github.com/user-attachments/assets/d7124a29-5c4c-4d6d-a6b1-99a11d4d0d33" />
-<img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/6e95565a-55cc-4582-9ef4-4b6b8bba66a5" />
 
 # Trophies (One-time catches)
 
