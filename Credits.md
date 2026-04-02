@@ -45,7 +45,7 @@ Here you'll find a non-extensive list of people who have contribuited to the mod
 - Farmer's Delight Add-on Help, and Curios Support Help
 
 ### quipinny
-- Fish asset pack - https://quipinny.itch.io/new100fishpack
+- [Base Fish Sprites Asset Pack](https://quipinny.itch.io/very-big-fish-pack)
 
 ### Kaupenjoe Community & Neoforge Community
 - Always happy to help with any issues that arose
