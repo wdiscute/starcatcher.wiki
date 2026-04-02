@@ -46,6 +46,7 @@ Here you'll find a non-extensive list of people who have contribuited to the mod
 
 ### quipinny
 - [Base Fish Sprites Asset Pack](https://quipinny.itch.io/very-big-fish-pack)
+- Rod Skins and other Miscellanious Item Sprites
 
 ### Kaupenjoe Community & Neoforge Community
 - Always happy to help with any issues that arose
