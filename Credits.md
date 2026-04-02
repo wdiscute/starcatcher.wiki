@@ -44,6 +44,9 @@ Here you'll find a non-extensive list of people who have contribuited to the mod
 ### Axtro
 - Farmer's Delight Add-on Help, and Curios Support Help
 
+### quipinny
+- Fish asset pack - https://quipinny.itch.io/new100fishpack
+
 ### Kaupenjoe Community & Neoforge Community
 - Always happy to help with any issues that arose
 
