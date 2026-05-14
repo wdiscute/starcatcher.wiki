@@ -1,3 +1,9 @@
+This wiki hasn't been updated for a few versions! Check this website which contains a well written guide until I have the time to update the official wiki.
+
+https://www.minecraft-guides.com/mod/starcatcher/
+
+
+
 Starcatcher is a fishing mod, adding a new fishing minigame, 90+ fishes, cosmetics, fishing tournaments, and more!
 
 > [!WARNING] 
