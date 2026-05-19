@@ -1,1 +1,1 @@
-this section of the wiki is still WIP. Join the discord for any questions or if you need help
+The official wiki will be updated once v2.4 comes out which should make the end of Starcatcher's lifespan feature-wise. Feel free to join the discord and ask me directly if you have any questions about the mod.
