@@ -1,1 +1,5 @@
-The official wiki will be updated once v2.4 comes out which should make the end of Starcatcher's lifespan feature-wise. Feel free to join the discord and ask me directly if you have any questions about the mod.
+Here is a quick video tutorial on how to add your own fish to Starcatcher using a datapack
+
+[https://www.youtube.com/watch?v=9PuHmaWDKsU](https://www.youtube.com/watch?v=9PuHmaWDKsU)
+
+For further questions please ask me directly through Discord, this wiki is very low on the priority list and is unlikely to receive updates in the near future.
