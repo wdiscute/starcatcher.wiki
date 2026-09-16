@@ -44,6 +44,9 @@ Here you'll find a non-extensive list of people who have contribuited to the mod
 ### Axtro
 - Farmer's Delight Add-on Help, and Curios Support Help
 
+### NifastGreentail
+- Miscellaneous fish item sprites
+
 ### quipinny
 - [Base Fish Sprites Asset Pack](https://quipinny.itch.io/very-big-fish-pack)
 - Rod Skins and other Miscellanious Item Sprites
