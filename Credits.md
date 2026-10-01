@@ -27,6 +27,9 @@ Here you'll find a non-extensive list of people who have contribuited to the mod
 - 3D Fish Models
 - Miscellaneous Item Sprite Tweaks
 
+### Pure
+- 3D Fish Models
+
 ### Redeix
 - Selling Bin Model
 - Tackle Box Model & Animations
