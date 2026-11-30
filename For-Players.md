@@ -1,6 +1,7 @@
-The official wiki will be updated once v2.4 comes out which should mark the end of Starcatcher's lifespan feature-wise. Feel free to join the discord and ask me directly if you have any questions about the mod. The in-game guide should cover pretty much everything needed for gameplay purposes.
+# This wiki has moved
 
-Check this video tutorial I've recorded going every feature as of v2.3!
+The Starcatcher wiki now lives on my website:
 
-https://www.youtube.com/watch?v=H5sIsgm6FhA
+## ➡️ [https://cloudywd.dev/mods/starcatcher/](https://cloudywd.dev/mods/starcatcher/)
 
+This GitHub wiki is no longer maintained.
