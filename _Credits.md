@@ -1,7 +1,14 @@
-# This wiki has moved
+There have been a lot of different artists who were either comissioned or donated their time out of their own will to contribuite to the mod! 
+Here you'll find a non-extensive list of people who have contribuited to the mod's development
 
-The Starcatcher wiki now lives on my website:
+### wdiscute: 
+- Main developer
 
-## ➡️ [https://cloudywd.dev/mods/starcatcher/](https://cloudywd.dev/mods/starcatcher/)
+### Nikdo53
+- Fishing minigame UI art
+- Code help
+- Most of the 1.20.1 backports
 
-This GitHub wiki is no longer maintained.
+### DayTheMagpie
+- 
+
